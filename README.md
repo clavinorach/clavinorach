@@ -1,36 +1,45 @@
-<h2> Hi, I'm Clavino Rachmadi! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<img src="https://raw.githubusercontent.com/asmitbm/asmitbm/master/src/header_.png?token=ATQS65TR7ETTG5RLJUDIDBLBN34HE" width="100%">
-<img align='right' src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2RuM3FmdjMxNDkwaHhxMmplMzFnb21oNTFrNmtzZ3F0c3FqOTFsNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUA7bdpLxQhsSQdyog/giphy.gif" width="230">
-<p><em>Computer Science Student at <a href="https://github.com/clavinorach/">Mercu Buana University</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30">
-</em></p>
+<div align="center">
+  <img src="./assets/profile-banner.svg" alt="Clavino Rachmadi — Software Engineering, Data Engineering and Applied AI" width="100%"/>
 
-[![Email: clavinorach@gmail.com](https://img.shields.io/badge/Email-clavinorach%40gmail.com-red?style=flat-square&logo=Gmail)](mailto:clavinorach@gmail.com)
-[![Linkedin: clavinorachmadi](https://img.shields.io/badge/-clavinorachmadi-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/clavinorachmadi/)](https://www.linkedin.com/in/clavinorachmadi/)
-[![Instagram: clavinorch](https://img.shields.io/badge/-clavinorch-purple?style=flat-square&logo=Instagram&logoColor=white&link=https://www.instagram.com/clavinorch/)](https://www.instagram.com/clavinorch/)
-
-![Visitors](https://komarev.com/ghpvc/?username=clavinorach&style=flat&label=visitors)&nbsp;
-[![GitHub clavinorach](https://img.shields.io/github/followers/clavinorach?label=follow&style=social)](https://github.com/clavinorach)
-
-
-
-
-
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
-
-```javascript
-const clavino = {
-  pronouns: "he" | "him",
-  code: [Javascript, Typescript, HTML, CSS, Python],
-  tools: [React, Node, Express, Next, Postgre, MySQL, AWS],
-
- currently: "I am learning fullstack web development and Machine Learning"
-}
-```
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+  <p><a href="https://clavinorach.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://clavinorach.vercel.app/cv">Résumé</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/clavinorachmadi/">LinkedIn</a></p>
+</div>
 
 ---
 
-![snake gif](https://github.com/clavinorach/clavinorach/blob/output/github-contribution-grid-snake.gif)
+### About me
 
+I'm a final-year Computer Science student at Universitas Mercu Buana, working at the intersection of **software engineering, data engineering, and applied AI**. I enjoy making complex data and technical systems useful, reliable, and accessible.
 
+In my recent internships, I worked on data automation, schema migration and validation, and product testing. My current research explores visual retrieval-augmented generation and evidence-aware reranking for academic information systems.
+
+### Selected engineering work
+
+| Project | What it does |
+| :--- | :--- |
+| [Hybrid CNN–ViT](https://github.com/clavinorach/hybrid-cnn-vit) | Combines local convolutional features with transformer attention for image classification. |
+| [LIRA-Gen](https://github.com/clavinorach/LIRA-Gen) | Automates visual speech dataset preparation, including alignment, segmentation, and metadata generation. |
+| [Malaria Cell Detection](https://github.com/clavinorach/Malaria-Cell-Detection) | Explores CNN-based cell classification and transfer learning with multiple architectures. |
+| [Car Rental Web Application](https://github.com/clavinorach/car-rental-web-application) | Documented educational PHP/MariaDB rental application with tested customer and admin workflows and synthetic demo data. |
+
+More project case studies, professional experience, and research context are available in my [portfolio](https://clavinorach.vercel.app/).
+
+### Technical focus
+
+| Area | Tools & concepts |
+| :--- | :--- |
+| Data engineering | Python, SQL, PostgreSQL, XML/XSD, data validation, ETL concepts |
+| Backend & web | Go, Node.js, FastAPI, REST APIs, React, Next.js, TypeScript |
+| Applied AI | PyTorch, scikit-learn, computer vision, RAG, retrieval evaluation |
+| Delivery & quality | Git, Docker, CI/CD, functional testing, UAT, documentation |
+
+### Currently exploring
+
+- Data pipeline orchestration and cloud architecture.
+- Reproducible retrieval evaluation and multimodal information systems.
+- Designing dependable systems that meet real stakeholder requirements.
+
+---
+
+<div align="center">
+  <sub>Build with curiosity. Validate with evidence. Document with care.</sub>
+</div>
