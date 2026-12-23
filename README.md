@@ -34,6 +34,10 @@ I'm a final-year Informatics student at Universitas Mercu Buana, Indonesia. I've
 | [LIRA-Gen](https://github.com/clavinorach/LIRA-Gen) | Indonesian visual speech recognition research |
 | [Weather & Sales Analysis](https://github.com/clavinorach/weather_sales_analysis) | Weather-based sales forecasting using synthetic case-study data |
 | [Heart Failure MLOps](https://github.com/clavinorach/mlops-heart-failure-demo) | Preprocessing, MLflow, Optuna and monitoring demo |
+| [Bookshelf FastAPI](https://github.com/clavinorach/bookshelf-fastapi) | Python REST API with SQLite and automated CRUD tests |
+| [Kofi](https://github.com/clavinorach/kofi-coffee-ordering-app) | Offline coffee ordering app with Expo and SQLite |
+
+Other project: [Student Grade Manager](https://github.com/clavinorach/student-grade-manager), an offline Expo and SQLite course project.
 
 ### Research
 
