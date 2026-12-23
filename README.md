@@ -33,13 +33,14 @@ I'm a final-year Informatics student at Universitas Mercu Buana, Indonesia. I've
 | [Hybrid CNN-ViT](https://github.com/clavinorach/hybrid-cnn-vit) | CIFAR-10 image classification and hyperparameter optimization |
 | [LIRA-Gen](https://github.com/clavinorach/LIRA-Gen) | Indonesian visual speech recognition research |
 | [Weather & Sales Analysis](https://github.com/clavinorach/weather_sales_analysis) | Weather-based sales forecasting using synthetic case-study data |
-| [Workflow CI](https://github.com/clavinorach/Workflow-CI) | Machine learning training and evaluation workflow |
+| [Heart Failure MLOps](https://github.com/clavinorach/mlops-heart-failure-demo) | Preprocessing, MLflow, Optuna and monitoring demo |
 
 ### Research
 
 - [PINGS](https://arxiv.org/abs/2509.11284) — physics-informed generative sampling; second author. [Code](https://github.com/clavinorach/PINGS-FGS-3D)
 - [DST-GNN](https://arxiv.org/abs/2603.00488) — dynamic spatio-temporal graphs for EEG analysis; second author.
 - [Meta-DST-GNN](https://github.com/clavinorach/meta-dst-gnn) — collaborative EEG research.
+- [FORMAT journal article](https://clavinorach.vercel.app/publications) — greedy and dynamic programming for interval scheduling; co-author.
 - UMB PixelRAG — visual retrieval and evidence-aware reranking for academic information.
 
 [More projects and publications on my portfolio ↗](https://clavinorach.vercel.app/)
