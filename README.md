@@ -1,57 +1,47 @@
-<div align="center">
-  <img src="./assets/profile-banner.svg" alt="Clavino Rachmadi — Engineering and Research Portfolio" width="100%"/>
-  <p>
-    <a href="https://clavinorach.vercel.app/"><img src="./assets/link-portfolio.svg" alt="Portfolio" width="29%"/></a>
-    <a href="https://clavinorach.vercel.app/cv"><img src="./assets/link-resume.svg" alt="Résumé / CV" width="29%"/></a>
-    <a href="https://www.linkedin.com/in/clavinorachmadi/"><img src="./assets/link-linkedin.svg" alt="LinkedIn" width="29%"/></a>
-  </p>
-</div>
+<h1 align="center">Hi, I'm Clavino Rachmadi</h1>
 
-### 01 — About
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1400&color=4B83C3&center=true&vCenter=true&width=480&lines=Software+Engineering;Data+Engineering;Applied+AI+%26+Research" alt="Software Engineering, Data Engineering, Applied AI and Research" />
+</p>
 
-I'm a final-year Computer Science student at **Universitas Mercu Buana**, working across software engineering, data engineering, and applied AI. I am interested in building dependable systems, turning data into useful decisions, and validating AI results with evidence.
+<p align="center">
+  <a href="https://clavinorach.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-172B4D?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://clavinorach.vercel.app/cv"><img src="https://img.shields.io/badge/CV-172B4D?style=flat-square&logo=readthedocs&logoColor=white" alt="CV" /></a>
+  <a href="https://www.linkedin.com/in/clavinorachmadi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-| Experience | Focus |
-| :--- | :--- |
-| Indonesia Stock Exchange | Data migration, reporting schema validation, product research |
-| Telkom Indonesia | Data automation, data quality and functional validation |
-| Freelance software development | API integration, issue analysis, testing and delivery |
+I'm a final-year Informatics student at Universitas Mercu Buana, Indonesia. I've worked on data migration at the Indonesia Stock Exchange, data automation at Telkom Indonesia, and software development as a freelancer. Currently, I'm studying data engineering and researching visual retrieval-augmented generation.
 
-<div align="center"><img src="./assets/divider.svg" alt="" width="100%"/></div>
+### Languages & tools
 
-### 02 — Featured work
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,go,js,ts,postgres,mysql,fastapi,nodejs,react,nextjs,pytorch,sklearn,docker,git,githubactions,gcp&perline=8" alt="Python, Go, JavaScript, TypeScript, PostgreSQL, MySQL, FastAPI, Node.js, React, Next.js, PyTorch, scikit-learn, Docker, Git, GitHub Actions, Google Cloud" /></a>
+  <br />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="42" height="42" alt="pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="42" height="42" alt="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" width="42" height="42" alt="Grafana" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" width="42" height="42" alt="Prometheus" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="42" height="42" alt="Postman" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI" />
+</p>
 
-<div align="center">
-  <a href="https://github.com/clavinorach/PINGS-FGS-3D"><img src="./assets/card-pings.svg" alt="PINGS — physics-informed generative sampling, co-author research fork" width="49%"/></a>
-  <a href="https://github.com/clavinorach/meta-dst-gnn"><img src="./assets/card-meta.svg" alt="Meta-DST-GNN — cross-population EEG graph modeling, team research fork" width="49%"/></a>
-  <a href="https://github.com/clavinorach/weather_sales_analysis"><img src="./assets/card-weather.svg" alt="Weather and Sales — synthetic educational forecasting case study" width="49%"/></a>
-  <a href="https://github.com/clavinorach/hybrid-cnn-vit"><img src="./assets/card-hybrid.svg" alt="Hybrid CNN-ViT — image classification and optimization" width="49%"/></a>
-  <a href="https://github.com/clavinorach/LIRA-Gen"><img src="./assets/card-lira.svg" alt="LIRA-Gen — team visual speech dataset pipeline" width="49%"/></a>
-  <a href="https://github.com/clavinorach/Workflow-CI"><img src="./assets/card-workflow.svg" alt="ML Workflow CI — repeatable training and evaluation workflow" width="49%"/></a>
-</div>
+### Selected projects
 
-More software projects: [Bookshelf REST API](https://github.com/clavinorach/bookshelf-api-back-end) · [Car Rental Web Application](https://github.com/clavinorach/car-rental-web-application) · [All portfolio case studies](https://clavinorach.vercel.app/projects)
+| Project | Description |
+| --- | --- |
+| [Hybrid CNN-ViT](https://github.com/clavinorach/hybrid-cnn-vit) | CIFAR-10 image classification and hyperparameter optimization |
+| [LIRA-Gen](https://github.com/clavinorach/LIRA-Gen) | Indonesian visual speech recognition research |
+| [Weather & Sales Analysis](https://github.com/clavinorach/weather_sales_analysis) | Weather-based sales forecasting using synthetic case-study data |
+| [Workflow CI](https://github.com/clavinorach/Workflow-CI) | Machine learning training and evaluation workflow |
 
-### 03 — Research & publications
+### Research
 
-- **PINGS — Physics-Informed Neural Network for Fast Generative Sampling.** Second author, [arXiv:2509.11284](https://arxiv.org/abs/2509.11284) · [code fork](https://github.com/clavinorach/PINGS-FGS-3D).
-- **Dynamic Spatio-Temporal Graph Neural Network for EEG Analysis.** Second author, [arXiv:2603.00488](https://arxiv.org/abs/2603.00488).
-- **Greedy and Dynamic Programming for Interval Scheduling with a Knapsack Constraint.** Co-author, FORMAT journal article. [Publication overview](https://clavinorach.vercel.app/publications).
-- **UMB PixelRAG.** Ongoing student research on visual retrieval, context relevance and evidence sufficiency.
+- [PINGS](https://arxiv.org/abs/2509.11284) — physics-informed generative sampling; second author. [Code](https://github.com/clavinorach/PINGS-FGS-3D)
+- [DST-GNN](https://arxiv.org/abs/2603.00488) — dynamic spatio-temporal graphs for EEG analysis; second author.
+- [Meta-DST-GNN](https://github.com/clavinorach/meta-dst-gnn) — collaborative EEG research.
+- UMB PixelRAG — visual retrieval and evidence-aware reranking for academic information.
 
-<div align="center"><img src="./assets/divider.svg" alt="" width="100%"/></div>
+[More projects and publications on my portfolio ↗](https://clavinorach.vercel.app/)
 
-### 04 — Technical focus
-
-<img src="./assets/tech-stack.svg" width="100%" alt="Python, SQL, PostgreSQL, Pandas, Power BI; Go, Node.js, FastAPI, Next.js, TypeScript; PyTorch, scikit-learn, RAG, Computer Vision; Git, Docker, CI/CD, UAT, Documentation"/>
-
-### 05 — Currently exploring
-
-- Data pipeline orchestration & cloud architecture
-- Multimodal information retrieval and reproducible evaluation
-- Building systems that solve real stakeholder requirements
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="" width="100%"/>
-  <sub>Build with curiosity · Validate with evidence · Document with care</sub>
-</div>
+---
