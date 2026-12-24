@@ -10,7 +10,38 @@
   <a href="https://www.linkedin.com/in/clavinorachmadi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-I'm a final-year Informatics student at Universitas Mercu Buana, Indonesia. I've worked on data migration at the Indonesia Stock Exchange, data automation at Telkom Indonesia, and software development as a freelancer. Currently, I'm studying data engineering and researching visual retrieval-augmented generation.
+I'm a final-year Informatics student at Universitas Mercu Buana. My work sits between software engineering, data pipelines, and applied machine learning. I previously worked on reporting-data migration at the Indonesia Stock Exchange and data automation at Telkom Indonesia; I also build and test applications as a freelance developer.
+
+**Current focus:** building reliable data systems and researching evidence-aware visual retrieval.
+
+## Selected work
+
+A few projects to start with. Each link leads to the actual code, research artifacts, or application documentation.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/clavinorach/PINGS-FGS-3D"><img src="https://raw.githubusercontent.com/clavinorach/PINGS-FGS-3D/main/outputs/pings_result.jpg" alt="PINGS generated sampling experiment" width="100%"></a>
+      <br><b><a href="https://github.com/clavinorach/PINGS-FGS-3D">PINGS</a></b><br>Collaborative generative-sampling research based on physics-informed neural networks. Co-author fork, with the original research credited.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/clavinorach/LIRA-Gen"><img src="https://clavinorach.vercel.app/case-studies/lira-gen-workflow.webp" alt="Team visual speech recognition workflow" width="100%"></a>
+      <br><b><a href="https://github.com/clavinorach/LIRA-Gen">LIRA-Gen</a></b><br>Word-level visual speech data preparation. I contributed to the shot-processing stage. Figure shows the wider team research workflow.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/clavinorach/car-rental-web-application"><img src="https://raw.githubusercontent.com/clavinorach/car-rental-web-application/main/docs/screenshots/catalog.png" alt="Vehicle catalog in the running demo" width="100%"></a>
+      <br><b><a href="https://github.com/clavinorach/car-rental-web-application">Car Rental</a></b><br>Attributed PHP/MariaDB application archive with eleven real customer and administrator screenshots.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://clavinorach.vercel.app/projects/django-ecommerce-platform"><img src="https://clavinorach.vercel.app/case-studies/clavstore-storefront.webp" alt="Original coursework storefront interface" width="100%"></a>
+      <br><b><a href="https://github.com/clavinorach/clavstore-django-demo">Clavstore</a></b><br>Django storefront and simulated checkout. Image is the original 2024 team coursework interface; the public demo excludes historical integrations.
+    </td>
+  </tr>
+</table>
+
+[More case studies ↗](https://clavinorach.vercel.app/projects)
 
 ### Languages & tools
 
@@ -28,20 +59,23 @@ I'm a final-year Informatics student at Universitas Mercu Buana, Indonesia. I've
 
 ### Project directory
 
-A selection of independent learning projects, reproducible demos, and collaborative research. CI badges show the current `main` test status where workflows are configured.
+<details>
+<summary>Browse projects by domain</summary>
+
+A directory of independent projects, educational demos and collaborative research. CI badges link to existing workflows where available.
 
 #### Data Engineering & Analytics
 
 | Project | What it does | Stack & checks |
 | --- | --- | --- |
 | [**Heart Failure MLOps**](https://github.com/clavinorach/mlops-heart-failure-demo) | Synthetic-data ML pipeline, Optuna tuning, MLflow and monitoring. | Python · MLflow · Grafana |
-| [**Weather & Sales Analysis**](https://github.com/clavinorach/weather_sales_analysis) | Synthetic sales forecasting and weather-driven analysis. | Python · pandas · scikit-learn |
+| [**Weather & Sales Analysis**](https://github.com/clavinorach/weather_sales_analysis) | Weather and synthetic daily sales analysis; exploratory forecasting. | Python · pandas · scikit-learn |
 
 #### AI & Research
 
 | Project | What it does | Stack & checks |
 | --- | --- | --- |
-| [**LIRA-Gen**](https://github.com/clavinorach/LIRA-Gen) | Indonesian visual speech recognition research (collaborative project). | Python · Computer vision |
+| [**LIRA-Gen**](https://github.com/clavinorach/LIRA-Gen) | Word-level visual speech dataset pipeline (collaborative project). | Python · Computer vision |
 | [**PINGS-FGS-3D**](https://github.com/clavinorach/PINGS-FGS-3D) | Physics-informed generative sampling (co-author fork). | Python · Generative models |
 | [**Meta-DST-GNN**](https://github.com/clavinorach/meta-dst-gnn) | Collaborative EEG graph-learning research (attributed fork). | Python · Graph neural networks |
 | [**Hybrid CNN-ViT**](https://github.com/clavinorach/hybrid-cnn-vit) | CIFAR-10 classification and hyperparameter optimization. | PyTorch · Optuna |
@@ -65,6 +99,8 @@ A selection of independent learning projects, reproducible demos, and collaborat
 | [**Student Grade Manager**](https://github.com/clavinorach/student-grade-manager) | Offline grades and weighted-score calculation. | Expo · TypeScript · SQLite<br>[![CI](https://github.com/clavinorach/student-grade-manager/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/clavinorach/student-grade-manager/actions/workflows/ci.yml) |
 | [**Car Rental**](https://github.com/clavinorach/car-rental-web-application) | Attributed rental-system demo with customer/admin flows. | PHP · MySQL |
 
+</details>
+
 [Browse all repositories ↗](https://github.com/clavinorach?tab=repositories)
 
 ### Research
@@ -78,3 +114,4 @@ A selection of independent learning projects, reproducible demos, and collaborat
 [More projects and publications on my portfolio ↗](https://clavinorach.vercel.app/)
 
 ---
+
