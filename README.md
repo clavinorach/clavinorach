@@ -45,6 +45,15 @@ I'm a Computer Science student at Universitas Mercu Buana. Most days you'll find
 
 Co-author of [PINGS](https://arxiv.org/abs/2509.11284) and [DST-GNN](https://arxiv.org/abs/2603.00488). My thesis is about helping a chatbot retrieve the right academic information from visual documents.
 
+### My GitHub in numbers
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=clavinorach&amp;mode=weekly&amp;theme=github-dark-blue&amp;card_width=460&amp;card_height=200&amp;hide_current_streak=true&amp;timezone=Asia%2FJakarta" height="200" alt="All-time contributions and longest weekly contribution streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=clavinorach&amp;theme=github_dark" height="200" alt="Top languages across public repositories" />
+</p>
+
+<sub>Activity counts reflect GitHub's visible contribution history; the language chart describes public repositories, not proficiency.</sub>
+
 ---
 
 If you're building something interesting, feel free to say hi!
