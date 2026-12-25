@@ -48,11 +48,24 @@ Co-author of [PINGS](https://arxiv.org/abs/2509.11284) and [DST-GNN](https://arx
 ### My GitHub in numbers
 
 <p>
+  <img src="https://komarev.com/ghpvc/?username=clavinorach&amp;style=flat-square&amp;label=Profile%20views&amp;color=172b4d" alt="Profile views counter" />
+  <a href="https://github.com/clavinorach?tab=followers"><img src="https://img.shields.io/github/followers/clavinorach?style=flat-square&amp;label=Followers&amp;logo=github&amp;color=172b4d" alt="GitHub followers" /></a>
+</p>
+
+<p>
   <img src="https://streak-stats.demolab.com/?user=clavinorach&amp;mode=weekly&amp;theme=github-dark-blue&amp;card_width=460&amp;card_height=200&amp;hide_current_streak=true&amp;timezone=Asia%2FJakarta" height="200" alt="All-time contributions and longest weekly contribution streak" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=clavinorach&amp;theme=github_dark" height="200" alt="Top languages across public repositories" />
 </p>
 
-<sub>Activity counts reflect GitHub's visible contribution history; the language chart describes public repositories, not proficiency.</sub>
+<sub>Activity counts reflect GitHub's visible contribution history. Profile views count hits, not unique visitors; language mix is not a proficiency score.</sub>
+
+**A few live build checks**
+
+<p>
+  <a href="https://github.com/clavinorach/crowdfunding-backend-demo/actions/workflows/ci.yml"><img src="https://github.com/clavinorach/crowdfunding-backend-demo/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push" alt="Crowdfunding Go tests" /></a>
+  <a href="https://github.com/clavinorach/kofi-coffee-ordering-app/actions/workflows/ci.yml"><img src="https://github.com/clavinorach/kofi-coffee-ordering-app/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push" alt="Kofi mobile checks" /></a>
+  <a href="https://github.com/clavinorach/clavstore-django-demo/actions/workflows/ci.yml"><img src="https://github.com/clavinorach/clavstore-django-demo/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push" alt="Clavstore Django tests" /></a>
+</p>
 
 ---
 
