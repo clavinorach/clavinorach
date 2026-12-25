@@ -1,16 +1,16 @@
 <h2>
-  Hi, I'm Clavino Rachmadi <img src="assets/hello-cat.gif" width="42" alt="Hello!" />
+  Hey, I'm Clavino! <img src="assets/hello-cat.gif" width="42" alt="Hello!" />
 </h2>
 
 <img align="right" src="assets/night-coding.gif" width="175" alt="A little animated companion" />
 
 **Software Engineering · Data Engineering · Applied AI**
 
-I'm a final-year Informatics student at Universitas Mercu Buana, Indonesia.
+I'm a Computer Science student at Universitas Mercu Buana. Most days you'll find me somewhere between a terminal and a Jupyter notebook, building things with data and figuring out why they break.
 
-At **Telkom Indonesia**, I helped automate CAPEX/OPEX classification, cutting processing from about a week to 1–2 days. At the **Indonesia Stock Exchange**, I contributed to migration across 100+ XML/XSD reporting schemas. I also build and test software as a freelance developer.
-
-Currently exploring visual retrieval and evidence-aware RAG for academic information.
+- 🔍 Currently working on visual RAG for my thesis.
+- 🌱 Learning more about data pipelines, AWS, and MLOps.
+- 🐛 Occasionally fixing a bug I introduced yesterday.
 
 <p>
   <a href="https://clavinorach.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-172B4D?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -20,7 +20,7 @@ Currently exploring visual retrieval and evidence-aware RAG for academic informa
 
 <br clear="right" />
 
-### Languages & tools
+### My toolbox
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,go,js,ts,postgres,mysql,fastapi,nodejs,react,nextjs&perline=10" alt="Python, Go, JavaScript, TypeScript, PostgreSQL, MySQL, FastAPI, Node.js, React, Next.js" />
@@ -33,6 +33,18 @@ Currently exploring visual retrieval and evidence-aware RAG for academic informa
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
-<sub>
-  <b>Research (co-author):</b> <a href="https://arxiv.org/abs/2509.11284">PINGS</a> · <a href="https://arxiv.org/abs/2603.00488">DST-GNN</a> &nbsp;|&nbsp; <a href="https://clavinorach.vercel.app/publications">Publications</a> · <a href="https://clavinorach.vercel.app/projects">Project case studies</a>
-</sub>
+### Things I've been building
+
+- **Data & ML:** [Heart Failure MLOps](https://github.com/clavinorach/mlops-heart-failure-demo) · [Weather & Sales](https://github.com/clavinorach/weather_sales_analysis)
+- **Backend & apps:** [Crowdfunding API](https://github.com/clavinorach/crowdfunding-backend-demo) · [Kofi](https://github.com/clavinorach/kofi-coffee-ordering-app) · [Bookshelf](https://github.com/clavinorach/bookshelf-fastapi)
+- **Research:** [LIRA-Gen](https://github.com/clavinorach/LIRA-Gen) · [PINGS](https://github.com/clavinorach/PINGS-FGS-3D) · [Meta-DST-GNN](https://github.com/clavinorach/meta-dst-gnn) (collaborative work)
+
+[📂 Explore my project showcase](https://clavinorach.vercel.app/showcase) · [Publications](https://clavinorach.vercel.app/publications)
+
+### A little research corner
+
+Co-author of [PINGS](https://arxiv.org/abs/2509.11284) and [DST-GNN](https://arxiv.org/abs/2603.00488). My thesis is about helping a chatbot retrieve the right academic information from visual documents.
+
+---
+
+If you're building something interesting, feel free to say hi!
